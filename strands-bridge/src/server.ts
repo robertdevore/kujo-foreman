@@ -57,6 +57,6 @@ export function createApp(options: { projectRoot?: string; stateRoot?: string; m
 }
 
 if (process.env.NODE_ENV !== "test") {
-  const port = Number(process.env.PORT ?? 8787); const { app } = createApp();
+  const port = Number(process.env.PORT ?? 8791); const { app } = createApp();
   app.listen(port, "0.0.0.0", () => process.stdout.write(`Kujo Foreman bridge listening on http://0.0.0.0:${port}\n`));
 }

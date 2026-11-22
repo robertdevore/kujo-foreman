@@ -29,7 +29,7 @@ need human judgment.
    `https://github.com/kujolang/kujo/releases/tag/v1.4.0`.
 2. Clone the public repository and run `npm run install:all`.
 3. Run `npm run dev`, then run `npm run dev:web` in a second terminal.
-4. Open `http://localhost:4173` and choose **Run golden demo**.
+4. Open `http://localhost:4182` and choose **Run golden demo**.
 5. When Foreman stops at the payment-policy boundary, choose **Authorize this
    change**. The run must finish as `READY_TO_SHIP` with complete evidence.
 

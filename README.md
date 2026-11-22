@@ -52,7 +52,7 @@ In another terminal:
 npm run dev:web
 ```
 
-Open `http://localhost:4173`, choose **Run golden demo**, watch the live evidence
+Open `http://localhost:4182`, choose **Run golden demo**, watch the live evidence
 stream, and resolve the single human decision. The web application talks to the
 real local service; its separate `/preview` route is explicitly labeled static.
 
