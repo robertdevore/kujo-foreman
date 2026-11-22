@@ -15,7 +15,7 @@ const context = await browser.newContext({
 const page = await context.newPage();
 const video = page.video();
 
-await page.goto("http://127.0.0.1:4173/new", { waitUntil: "domcontentloaded" });
+await page.goto("http://127.0.0.1:4182/new", { waitUntil: "domcontentloaded" });
 await page.waitForTimeout(5000);
 
 await page.getByRole("button", { name: /run golden demo/i }).click();

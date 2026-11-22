@@ -1,6 +1,6 @@
 {
   "name": "Kujo Foreman golden demo",
-  "url": "http://127.0.0.1:4173/new",
+  "url": "http://127.0.0.1:4182/new",
   "viewports": ["1920x1080"],
   "timeout_seconds": 120,
   "allow_external": false,
